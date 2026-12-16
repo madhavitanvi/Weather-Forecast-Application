@@ -47,10 +47,4 @@ Open-Meteo API – Provides weather forecasts and geographical location data wit
 - Learned how to store recent searches using LocalStorage.
 - Developed a responsive and interactive web application.
 
-## 👩‍💻 Developer
-
-Developed as part of an internship web development task.
-
----
-
 **Weather Forecast Application | Stay Updated. Stay Prepared. ☁️**
