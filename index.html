@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherPro | Weather Forecast</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+            <div class="logo">
+                <span>🌤️</span>
+                <h2>WeatherPro</h2>
+            </div>
+
+            <div class="header-right">
+                <p id="currentDate"></p>
+                <button id="themeToggle" class="theme-btn">🌙</button>
+            </div>
+        </header>
+
+        <!-- Search Section -->
+        <section class="search-section">
+            <h1>Weather Dashboard</h1>
+            <p class="subtitle">Check weather conditions anywhere in the world.</p>
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="cityInput"
+                    placeholder="Enter city name..."
+                >
+
+                <button id="searchBtn">Search</button>
+            </div>
+
+            <div class="extra-buttons">
+                <button id="locationBtn" class="location-btn">
+                    📍 Use My Location
+                </button>
+
+                <button id="unitToggle" class="unit-btn">
+                    Switch to °F
+                </button>
+            </div>
+
+            <p id="errorMessage"></p>
+        </section>
+
+        <!-- Current Weather -->
+        <section class="current-weather">
+
+            <div class="weather-main">
+                <div>
+                    <p class="small-heading">CURRENT WEATHER</p>
+
+                    <h2 id="cityName">Search a city</h2>
+
+                    <p id="weatherDescription">Weather information will appear here</p>
+
+                    <h1 id="temperature">--°C</h1>
+
+                    <p class="feels">
+                        Feels like <span id="feelsLike">--°C</span>
+                    </p>
+                </div>
+
+                <div id="weatherIcon">🌤️</div>
+            </div>
+
+            <div class="weather-details">
+
+                <div class="detail-card">
+                    <span>💧</span>
+                    <p>Humidity</p>
+                    <h3 id="humidity">--%</h3>
+                </div>
+
+                <div class="detail-card">
+                    <span>💨</span>
+                    <p>Wind Speed</p>
+                    <h3 id="windSpeed">-- km/h</h3>
+                </div>
+
+                <div class="detail-card">
+                    <span>🌡️</span>
+                    <p>Pressure</p>
+                    <h3 id="pressure">-- hPa</h3>
+                </div>
+
+                <div class="detail-card">
+                    <span>☀️</span>
+                    <p>UV Index</p>
+                    <h3 id="uvIndex">--</h3>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Hourly Forecast -->
+        <section class="forecast-section">
+            <h2>🕒 Hourly Forecast</h2>
+            <p class="section-subtitle">Weather for the next 8 hours</p>
+
+            <div class="hourly-forecast" id="hourlyForecast">
+                <p>Search for a city to see the forecast.</p>
+            </div>
+        </section>
+
+        <!-- Weekly Forecast -->
+        <section class="forecast-section">
+            <h2>📅 7-Day Forecast</h2>
+            <p class="section-subtitle">Weather for the upcoming days</p>
+
+            <div class="weekly-forecast" id="weeklyForecast">
+                <p>Search for a city to see the forecast.</p>
+            </div>
+        </section>
+
+        <!-- Recent Searches -->
+        <section class="recent-section">
+            <h2>🕘 Recent Searches</h2>
+
+            <div id="recentSearches" class="recent-searches">
+                <p>No recent searches yet.</p>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>WeatherPro © 2026 | Powered by Open-Meteo API</p>
+            <p>Stay updated. Stay prepared. ☁️</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
